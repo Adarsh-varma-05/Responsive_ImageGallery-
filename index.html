@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🌿 Responsive Image Gallery</h1>
+
+  <!-- 🔍 Search Bar -->
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Search images by name...">
+  </div>
+
+  <!-- 🎯 Filter Buttons -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="architecture">Architecture</button>
+  </div>
+
+  <!-- 🖼 Gallery Container -->
+  <div class="gallery">
+    <!-- Each .image represents one gallery item -->
+    <div class="image nature">
+      <img src="images/img1.jpeg" alt="Beautiful Nature View" />
+      <p class="caption">Beautiful Nature View</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/img2.jpeg" alt="Beautiful Nature View" />
+      <p class="caption">Beautiful Nature View</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/img3.jpeg" alt="Beautiful Nature View" />
+      <p class="caption">Beautiful Nature View</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/img4.jpeg" alt="Beautiful Nature View" />
+      <p class="caption">Beautiful Nature View</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/mimg1.jpeg" alt="Mountain Landscape" />
+      <p class="caption">Mountain Landscape</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/mimg2.jpeg" alt="Mountain Landscape" />
+      <p class="caption">Mountain Landscape</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/mimg3.jpeg" alt="Mountain Landscape" />
+      <p class="caption">Mountain Landscape</p>
+    </div>
+
+    <div class="image nature">
+      <img src="images/mimg4.jpeg" alt="Mountain Landscape" />
+      <p class="caption">Mountain Landscape</p>
+    </div>
+
+    <div class="image architecture">
+      <img src="images/aimg1.jpeg" alt="Modern Architecture" />
+      <p class="caption">Modern Architecture</p>
+    </div>
+
+    <div class="image architecture">
+      <img src="images/aimg2.jpeg" alt="Modern Architecture" />
+      <p class="caption">Modern Architecture</p>
+    </div>
+
+    <div class="image architecture">
+      <img src="images/aimg3.jpeg" alt="Modern Architecture" />
+      <p class="caption">Modern Architecture</p>
+    </div>
+
+    <div class="image architecture">
+      <img src="images/aimg4.jpeg" alt="Modern Architecture" />
+      <p class="caption">Modern Architecture</p>
+    </div>
+
+    <div class="image architecture">
+      <img src="images/cimg1.jpeg" alt="Classic Building" />
+      <p class="caption">Classic Building</p>
+    </div>
+
+     <div class="image architecture">
+      <img src="images/cimg2.jpeg" alt="Classic Building" />
+      <p class="caption">Classic Building</p>
+    </div>
+
+     <div class="image architecture">
+      <img src="images/cimg3.jpeg" alt="Classic Building" />
+      <p class="caption">Classic Building</p>
+    </div>
+
+     <div class="image architecture">
+      <img src="images/cimg4.jpeg" alt="Classic Building" />
+      <p class="caption">Classic Building</p>
+    </div>
+  </div>
+
+  <!-- 💡 Lightbox Modal (appears when image is clicked) -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="lightbox">
+    <p class="lightbox-caption"></p>
+
+    <!-- Navigation arrows -->
+    <div class="nav">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+
+    <!-- Download button -->
+    <a class="download-btn" download>Download</a>
+  </div>
+
+  <!-- 📜 Our main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
